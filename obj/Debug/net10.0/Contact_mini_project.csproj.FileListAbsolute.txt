@@ -1,0 +1,14 @@
+D:\GoML\Contact_mini_project\bin\Debug\net10.0\Contact_mini_project.exe
+D:\GoML\Contact_mini_project\bin\Debug\net10.0\Contact_mini_project.deps.json
+D:\GoML\Contact_mini_project\bin\Debug\net10.0\Contact_mini_project.runtimeconfig.json
+D:\GoML\Contact_mini_project\bin\Debug\net10.0\Contact_mini_project.dll
+D:\GoML\Contact_mini_project\bin\Debug\net10.0\Contact_mini_project.pdb
+D:\GoML\Contact_mini_project\obj\Debug\net10.0\Contact_mini_project.GeneratedMSBuildEditorConfig.editorconfig
+D:\GoML\Contact_mini_project\obj\Debug\net10.0\Contact_mini_project.AssemblyInfoInputs.cache
+D:\GoML\Contact_mini_project\obj\Debug\net10.0\Contact_mini_project.AssemblyInfo.cs
+D:\GoML\Contact_mini_project\obj\Debug\net10.0\Contact_mini_project.csproj.CoreCompileInputs.cache
+D:\GoML\Contact_mini_project\obj\Debug\net10.0\Contact_mini_project.dll
+D:\GoML\Contact_mini_project\obj\Debug\net10.0\refint\Contact_mini_project.dll
+D:\GoML\Contact_mini_project\obj\Debug\net10.0\Contact_mini_project.pdb
+D:\GoML\Contact_mini_project\obj\Debug\net10.0\Contact_mini_project.genruntimeconfig.cache
+D:\GoML\Contact_mini_project\obj\Debug\net10.0\ref\Contact_mini_project.dll
